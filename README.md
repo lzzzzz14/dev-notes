@@ -60,6 +60,16 @@ docker pull images
 
 ---
 
+### 📝 Neovim（编辑器）
+
+- `i` / `a` / `I` / `A` 进入输入模式
+- `hjkl` 移动，`w` / `b` 按词跳转，`gg` / `G` 首尾
+- `yy` 复制行，`dd` 删除行，`p` 粘贴，`u` 撤销
+
+👉 [进入 Neovim 基础操作](neovim/README.md)
+
+---
+
 ## 📁 仓库结构约定
 
 ```text
@@ -71,9 +81,11 @@ dev-notes/
 ├── conda/           # Conda 专用速查与文档
 │   ├── README.md
 │   └── docs/
-└── docker/          # Docker（预留）
-    ├── README.md
-    └── docs/
+├── docker/          # Docker（预留）
+│   ├── README.md
+│   └── docs/
+└── neovim/          # Neovim 基础操作
+    └── README.md
 ```
 
 ### 约定说明
